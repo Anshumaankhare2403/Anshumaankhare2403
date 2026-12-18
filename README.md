@@ -1,4 +1,4 @@
-# Hi, I'm Anshumaan Khare 👋
+# Hi, I'm Anshumaan Khare
 
 **Software Developer** in Bengaluru, India — building full-stack web apps, offline-first Flutter apps, desktop tools, and cloud infrastructure on AWS.
 
